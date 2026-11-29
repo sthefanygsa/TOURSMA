@@ -1,6 +1,6 @@
 # TOUR São Miguel Arcanjo - Site Institucional de Turismo
 
-O **TOUR São Miguel Arcanjo** é um site institucional projetado para centralizar e organizar a divulgação de atrativos turísticos, serviços e eventos locais. Desenvolvido originalmente como um projeto acadêmico para o curso de Análise e Desenvolvimento de Sistemas (FATEC), a plataforma funciona como um guia digital focado na valorização do turismo e do comércio regional.
+O **TOUR São Miguel Arcanjo** é um site institucional projetado para centralizar e organizar a divulgação de atrativos turísticos, serviços e eventos locais. Desenvolvido originalmente como um projeto acadêmico para o curso de Análise e Desenvolvimento de Sistemas, a plataforma funciona como um guia digital focado na valorização do turismo e do comércio regional.
 
 ---
 
